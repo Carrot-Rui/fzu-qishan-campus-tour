@@ -4,6 +4,8 @@
 
 [下载 1080p 精混版 MP4](https://github.com/Carrot-Rui/fzu-qishan-campus-tour/releases/download/v3-fhd-remix/FZU-Qishan-1080p-v3.mp4) · [发行页](https://github.com/Carrot-Rui/fzu-qishan-campus-tour/releases/tag/v3-fhd-remix)
 
+[![片尾，夕照下的旗山校区](qishan-sunset.jpg)](https://github.com/Carrot-Rui/fzu-qishan-campus-tour/releases/tag/v3-fhd-remix)
+
 全长 2 分 18.5 秒，1920 × 1080，30 帧/秒。画面使用 Blender 和 Python 制作，配有原创电子音乐和同步音效，无旁白。本仓库只发布成片和说明。
 
 ## 片中路线
