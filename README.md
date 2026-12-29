@@ -2,7 +2,7 @@
 
 从东门出发，穿过晋江楼四层的自习区，看看图书馆屋盖下的中庭，再沿操场飞进宿舍。回程经过水边的福友阁，最后在夕照里回到东门。
 
-[在哔哩哔哩观看](https://www.bilibili.com/video/BV1MJ2TziE74/)
+[在哔哩哔哩观看](https://www.bilibili.com/video/BV1MJ2TziE74/) · [下载 1080p 精混版 MP4](https://github.com/Carrot-Rui/fzu-qishan-campus-tour/releases/download/v3-fhd-remix/FZU-Qishan-1080p-v3.mp4) · [发行页](https://github.com/Carrot-Rui/fzu-qishan-campus-tour/releases/tag/v3-fhd-remix)
 
 [![片尾，夕照下的旗山校区](qishan-sunset.jpg)](https://www.bilibili.com/video/BV1MJ2TziE74/)
 
